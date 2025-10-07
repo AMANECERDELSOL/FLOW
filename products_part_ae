@@ -1,0 +1,15 @@
+  ('Sérum Péptidos Reafirmante', 'serum-peptidos-reafirmante', 'Complejo de péptidos que estimula colágeno', 'Firmeza y elasticidad', 1650, (SELECT id FROM categories WHERE slug = 'serum-tratamientos'), 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800', '["Péptidos activos", "Estimula colágeno", "Reafirma", "Anti-edad"]', '¡Hola! Péptidos son el futuro del cuidado 🚀. Tip: combínalos con retinol...', 'limited', 35),
+
+  ('Tratamiento Ácido Glicólico 7%', 'tratamiento-acido-glicolico-7', 'Exfoliante químico que renueva la piel', 'Renovación celular profunda', 1180, (SELECT id FROM categories WHERE slug = 'serum-tratamientos'), 'https://images.unsplash.com/photo-1612817288484-6f916006741a?w=800', '["Exfoliación química", "Renueva piel", "Mejora textura", "Luminosidad"]', '¡Hola! Ácido Glicólico renueva 🔄. IMPORTANTE: empieza 2 veces/semana...', 'in_stock', 36),
+
+  ('Sérum Alfa Arbutina Aclarante', 'serum-alfa-arbutina-aclarante', 'Tratamiento aclarante suave y efectivo', 'Aclara manchas suavemente', 1280, (SELECT id FROM categories WHERE slug = 'serum-tratamientos'), 'https://images.unsplash.com/photo-1612817288484-6f916006741a?w=800', '["Aclara manchas", "Suave", "Uniforme", "Sin irritar"]', '¡Hola! Alfa Arbutina es súper suave 🤍. Tip: combínala con vitamina C...', 'in_stock', 37),
+
+  ('Sérum Cafeína Contorno Ojos', 'serum-cafeina-contorno-ojos', 'Sérum específico que descongestiona y reduce ojeras', 'Mirada despierta', 1150, (SELECT id FROM categories WHERE slug = 'serum-tratamientos'), 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800', '["Con cafeína", "Reduce ojeras", "Descongestiona", "Efecto frío"]', '¡Hola! Cafeína para ojos es energía 👁️. Tip: guárdalo en nevera...', 'in_stock', 38),
+
+  ('Ampolla Flash Luminosidad', 'ampolla-flash-luminosidad', 'Ampolla de efecto inmediato para ocasiones especiales', 'Luminosidad instantánea', 580, (SELECT id FROM categories WHERE slug = 'serum-tratamientos'), 'https://images.unsplash.com/photo-1612817288484-6f916006741a?w=800', '["Efecto flash", "Luminosidad inmediata", "Ocasiones especiales", "Una aplicación"]', '¡Hola! Ampolla Flash es tu as bajo la manga 💎. Tip: úsala antes de eventos...', 'in_stock', 39),
+
+  ('Tratamiento Facial Bifásico', 'tratamiento-facial-bifasico', 'Tratamiento de dos fases: exfoliación + hidratación', 'Sistema 2 en 1', 1380, (SELECT id FROM categories WHERE slug = 'serum-tratamientos'), 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800', '["Sistema bifásico", "Exfolia e hidrata", "Resultados visibles", "Innovador"]', '¡Hola! Bifásico es innovación 🧪. Consejo: agita bien antes de usar...', 'in_stock', 40);
+
+-- Natural Collection Products
+INSERT INTO products (name, slug, description, short_description, price, category_id, image_url, benefits, whatsapp_tip, stock_status, sort_order)
+VALUES

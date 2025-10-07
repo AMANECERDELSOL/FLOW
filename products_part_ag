@@ -1,0 +1,4 @@
+
+  ('Exfoliante Café Orgánico', 'exfoliante-cafe-organico', 'Exfoliante corporal con café orgánico molido', 'Energía y renovación', 820, (SELECT id FROM categories WHERE slug = 'coleccion-natural'), 'https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=800', '["Café orgánico", "Anti-celulitis", "Energizante", "100% natural"]', '¡Hola! Café Orgánico despierta tu piel ☕. Tip: usa con movimientos firmes...', 'in_stock', 49),
+
+  ('Hidrolato Rosa Damascena', 'hidrolato-rosa-damascena', 'Agua floral de rosa damascena destilada', 'Tónico natural de lujo', 880, (SELECT id FROM categories WHERE slug = 'coleccion-natural'), 'https://images.unsplash.com/photo-1571875257727-256c39da42af?w=800', '["100% natural", "Rosa damascena", "Tónico facial", "Aroma exquisito"]', '¡Hola! Hidrolato Rosa es lujo natural 🌹. Tip: rocíalo generosamente...', 'in_stock', 50);

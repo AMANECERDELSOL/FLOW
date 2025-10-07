@@ -1,0 +1,15 @@
+-- Add comprehensive product catalog for Luka Natural Elegance
+-- This will populate the database with diverse beauty products
+
+-- Additional Facial Care Products
+INSERT INTO products (name, slug, description, short_description, price, category_id, image_url, benefits, whatsapp_tip, stock_status, sort_order)
+VALUES
+  ('Gel Limpiador Facial Suave', 'gel-limpiador-facial-suave', 'Gel limpiador que elimina impurezas respetando el equilibrio natural de la piel', 'Limpieza profunda sin resecar', 690, (SELECT id FROM categories WHERE slug = 'cuidado-facial'), 'https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=800', '["Limpieza profunda", "Respeta el pH", "Sin sulfatos", "Apto piel sensible"]', '¡Hola! El Gel Limpiador es tu aliado diario 🧼. Tip: úsalo mañana y noche para una piel fresca...', 'in_stock', 11),
+
+  ('Agua Micelar 3 en 1', 'agua-micelar-3-en-1', 'Limpia, desmaquilla y tonifica en un solo paso sin enjuague', 'Triple acción sin enjuague', 780, (SELECT id FROM categories WHERE slug = 'cuidado-facial'), 'https://images.unsplash.com/photo-1570554886111-e80fcca6a029?w=800', '["3 en 1", "Sin alcohol", "Sin fragancia", "Piel suave"]', '¡Hola! Agua Micelar es súper práctica 💧. Consejo: úsala con algodón sin frotar...', 'in_stock', 12),
+
+  ('Protector Solar SPF 50+', 'protector-solar-spf50', 'Máxima protección con acabado invisible y mate', 'Protección solar invisible', 1050, (SELECT id FROM categories WHERE slug = 'cuidado-facial'), 'https://images.unsplash.com/photo-1556228852-80c3f7537be5?w=800', '["SPF 50+", "Sin rastro blanco", "Mate", "Resistente agua"]', '¡Hola! El protector solar es esencial ☀️. Tip: aplícalo 30min antes de salir...', 'in_stock', 13),
+
+  ('Bruma Hidratante Termal', 'bruma-hidratante-termal', 'Bruma refrescante con agua termal que hidrata al instante', 'Frescura e hidratación instant', 650, (SELECT id FROM categories WHERE slug = 'cuidado-facial'), 'https://images.unsplash.com/photo-1571875257727-256c39da42af?w=800', '["Hidratación instantánea", "Calma irritaciones", "Fija maquillaje", "Portátil"]', '¡Hola! La Bruma es perfecta para el bolso 🌊. Tip: úsala durante el día...', 'in_stock', 14),
+
+  ('Crema Anti-Arrugas Día', 'crema-anti-arrugas-dia', 'Crema de día con retinol que reduce arrugas y protege', 'Anti-edad con protección', 1380, (SELECT id FROM categories WHERE slug = 'cuidado-facial'), 'https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=800', '["Reduce arrugas", "Con retinol", "SPF 15", "Textura sedosa"]', '¡Hola! Crema Anti-Arrugas es increíble 🌟. Tip: aplícala después del sérum...', 'in_stock', 15),

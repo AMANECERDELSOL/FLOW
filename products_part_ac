@@ -1,0 +1,15 @@
+
+  ('Gel Ducha Nutritivo', 'gel-ducha-nutritivo', 'Gel de ducha que limpia y nutre sin resecar la piel', 'Limpieza nutritiva diaria', 580, (SELECT id FROM categories WHERE slug = 'cuidado-corporal'), 'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=800', '["No reseca", "Nutriente", "Espuma cremosa", "Aroma natural"]', '¡Hola! Gel Ducha deja tu piel suave 🚿. Consejo: úsalo con esponja vegetal...', 'in_stock', 22),
+
+  ('Manteca Corporal Ultra Nutritiva', 'manteca-corporal-ultra-nutritiva', 'Manteca corporal rica para pieles muy secas', 'Nutrición extrema', 1280, (SELECT id FROM categories WHERE slug = 'cuidado-corporal'), 'https://images.unsplash.com/photo-1556228720-195a672e8a03?w=800', '["Textura rica", "Pieles secas", "Nutrición intensa", "Larga duración"]', '¡Hola! Manteca Corporal es perfecta para invierno ❄️. Tip: caliéntala en manos...', 'in_stock', 23),
+
+  ('Exfoliante Corporal Azúcar', 'exfoliante-corporal-azucar', 'Exfoliante con azúcar y aceites que deja la piel suave', 'Suavidad con azúcar natural', 890, (SELECT id FROM categories WHERE slug = 'cuidado-corporal'), 'https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=800', '["Azúcar natural", "Aceites nutritivos", "Piel suave", "Aroma dulce"]', '¡Hola! Exfoliante Azúcar huele delicioso 🍬. Tip: usa 1-2 veces/semana...', 'in_stock', 24),
+
+  ('Aceite Seco Corporal Multifunción', 'aceite-seco-corporal-multifuncion', 'Aceite seco para cuerpo y cabello con absorción inmediata', 'Aceite seco multiuso', 1150, (SELECT id FROM categories WHERE slug = 'cuidado-corporal'), 'https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?w=800', '["Absorción rápida", "Cuerpo y cabello", "No engrasa", "Brillo natural"]', '¡Hola! Aceite Seco es super versátil ✨. Tip: úsalo también en puntas del pelo...', 'in_stock', 25),
+
+  ('Crema Manos Reparadora', 'crema-manos-reparadora', 'Crema de manos intensiva que repara y protege', 'Manos suaves y protegidas', 480, (SELECT id FROM categories WHERE slug = 'cuidado-corporal'), 'https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=800', '["Reparación intensa", "No grasa", "Absorción rápida", "Portátil"]', '¡Hola! Crema Manos es esencial 🙌. Consejo: llévala siempre contigo...', 'in_stock', 26),
+
+  ('Gel Reafirmante Corporal', 'gel-reafirmante-corporal', 'Gel con cafeína que reafirma y tonifica la piel', 'Reafirmante con cafeína', 1380, (SELECT id FROM categories WHERE slug = 'cuidado-corporal'), 'https://images.unsplash.com/photo-1556228720-195a672e8a03?w=800', '["Con cafeína", "Efecto reafirmante", "Tonifica", "Mejora textura"]', '¡Hola! Gel Reafirmante es increíble ⚡. Tip: aplícalo con masajes circulares...', 'in_stock', 27),
+
+  ('Bálsamo Corporal Calmante', 'balsamo-corporal-calmante', 'Bálsamo que calma pieles irritadas o sensibles', 'Calma y conforta', 980, (SELECT id FROM categories WHERE slug = 'cuidado-corporal'), 'https://images.unsplash.com/photo-1571875257727-256c39da42af?w=800', '["Calma irritaciones", "Piel sensible", "Sin fragancia", "Textura bálsamo"]', '¡Hola! Bálsamo Calmante es super gentle 🌸. Tip: úsalo en zonas sensibles...', 'in_stock', 28),
+

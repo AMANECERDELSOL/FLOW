@@ -1,0 +1,15 @@
+
+  ('Mousse Limpiadora Facial', 'mousse-limpiadora-facial', 'Espuma aireada que limpia profundamente sin resecar', 'Espuma suave y efectiva', 720, (SELECT id FROM categories WHERE slug = 'cuidado-facial'), 'https://images.unsplash.com/photo-1556229010-aa-1c-46-af-5?w=800', '["Textura mousse", "Limpieza profunda", "No reseca", "Uso diario"]', '¡Hola! La Mousse limpia suavemente ☁️. Consejo: un poco rinde mucho...', 'in_stock', 16),
+
+  ('Sérum Vitamina E', 'serum-vitamina-e', 'Sérum antioxidante que protege y nutre la piel', 'Protección antioxidante', 1180, (SELECT id FROM categories WHERE slug = 'serum-tratamientos'), 'https://images.unsplash.com/photo-1612817288484-6f916006741a?w=800', '["Antioxidante potente", "Nutre", "Protege", "Anti-edad"]', '¡Hola! Vitamina E es protección pura 🛡️. Tip: úsala por las noches...', 'in_stock', 17),
+
+  ('Crema Nutritiva Día/Noche', 'crema-nutritiva-dia-noche', 'Crema versátil de nutrición profunda para uso diario', 'Nutrición 24 horas', 1150, (SELECT id FROM categories WHERE slug = 'cuidado-facial'), 'https://images.unsplash.com/photo-1556228578-8c89e6adf884?w=800', '["Nutrición profunda", "Día y noche", "Textura rica", "Piel suave"]', '¡Hola! Una crema, dos usos 🌙☀️. Consejo: úsala generosamente...', 'in_stock', 18),
+
+  ('Mascarilla Hidratante Overnight', 'mascarilla-hidratante-overnight', 'Mascarilla de noche que hidrata mientras duermes', 'Hidratación nocturna intensa', 1050, (SELECT id FROM categories WHERE slug = 'cuidado-facial'), 'https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=800', '["Hidratación overnight", "Regenera", "No mancha", "Despierta radiante"]', '¡Hola! Mascarilla Overnight es magia nocturna ✨. Tip: úsala 2 veces/semana...', 'in_stock', 19),
+
+  ('Parches Ojos Energizantes', 'parches-ojos-energizantes', 'Parches de hidrogel que reducen ojeras y bolsas al instante', 'Ojos frescos en 15 minutos', 890, (SELECT id FROM categories WHERE slug = 'cuidado-facial'), 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800', '["Efecto frío", "Reduce ojeras", "Descongestiona", "Resultados instantáneos"]', '¡Hola! Parches de Ojos son salvavidas 👀. Tip: guárdalos en la nevera...', 'limited', 20);
+
+-- Body Care Products
+INSERT INTO products (name, slug, description, short_description, price, category_id, image_url, benefits, whatsapp_tip, stock_status, sort_order)
+VALUES
+  ('Loción Corporal Hidratante 500ml', 'locion-corporal-hidratante-500ml', 'Hidratación diaria con textura ligera y absorción rápida', 'Hidratación familiar formato XL', 950, (SELECT id FROM categories WHERE slug = 'cuidado-corporal'), 'https://images.unsplash.com/photo-1571875257727-256c39da42af?w=800', '["500ml", "Hidratación 24h", "Absorción rápida", "Aroma suave"]', '¡Hola! Loción 500ml rinde muchísimo 💚. Tip: aplícala después de la ducha...', 'in_stock', 21),

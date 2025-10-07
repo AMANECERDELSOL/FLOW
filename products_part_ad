@@ -1,0 +1,15 @@
+  ('Tratamiento Corporal Anti-Estrías', 'tratamiento-corporal-anti-estrias', 'Tratamiento preventivo y corrector de estrías', 'Previene y reduce estrías', 1450, (SELECT id FROM categories WHERE slug = 'cuidado-corporal'), 'https://images.unsplash.com/photo-1556229010-aa1c46af5?w=800', '["Previene estrías", "Mejora apariencia", "Hidratación profunda", "Elasticidad"]', '¡Hola! Anti-Estrías es preventivo 🌿. Consejo: úsalo con constancia...', 'in_stock', 29),
+
+  ('Espuma Limpiadora Corporal', 'espuma-limpiadora-corporal', 'Espuma cremosa que limpia suavemente todo el cuerpo', 'Limpieza cremosa y suave', 650, (SELECT id FROM categories WHERE slug = 'cuidado-corporal'), 'https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?w=800', '["Textura espuma", "Limpieza suave", "Hidratante", "Aroma delicado"]', '¡Hola! Espuma Limpiadora es un mimo ☁️. Tip: agita antes de usar...', 'in_stock', 30);
+
+-- Advanced Serums & Treatments
+INSERT INTO products (name, slug, description, short_description, price, category_id, image_url, benefits, whatsapp_tip, stock_status, sort_order)
+VALUES
+  ('Sérum Ácido Hialurónico Puro', 'serum-acido-hialuronico-puro', 'Sérum con ácido hialurónico de bajo peso molecular', 'Hidratación en profundidad', 1350, (SELECT id FROM categories WHERE slug = 'serum-tratamientos'), 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800', '["Hidratación profunda", "Rellena arrugas", "Efecto pulposo", "Todo tipo piel"]', '¡Hola! Ácido Hialurónico es hidratación pura 💧. Tip: aplícalo sobre piel húmeda...', 'limited', 31),
+
+  ('Sérum Retinol 0.5%', 'serum-retinol-05', 'Tratamiento anti-edad con retinol de liberación gradual', 'Anti-edad potente', 1580, (SELECT id FROM categories WHERE slug = 'serum-tratamientos'), 'https://images.unsplash.com/photo-1612817288484-6f916006741a?w=800', '["Con retinol", "Reduce arrugas", "Mejora textura", "Uso nocturno"]', '¡Hola! Retinol es el gold standard 🌟. IMPORTANTE: usa protector solar...', 'in_stock', 32),
+
+  ('Sérum Niacinamida 10%', 'serum-niacinamida-10', 'Sérum que controla grasa, minimiza poros y unifica tono', 'Control de grasa y poros', 1250, (SELECT id FROM categories WHERE slug = 'serum-tratamientos'), 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800', '["10% Niacinamida", "Controla grasa", "Minimiza poros", "Unifica tono"]', '¡Hola! Niacinamida es mágica para poros 🎯. Tip: úsala mañana y noche...', 'in_stock', 33),
+
+  ('Sérum Vitamina C 20%', 'serum-vitamina-c-20', 'Alta concentración de vitamina C estabilizada', 'Luminosidad máxima', 1480, (SELECT id FROM categories WHERE slug = 'serum-tratamientos'), 'https://images.unsplash.com/photo-1612817288484-6f916006741a?w=800', '["20% Vitamina C", "Antioxidante", "Ilumina", "Anti-manchas"]', '¡Hola! Vitamina C 20% es potente ☀️. Consejo: guárdalo en lugar fresco...', 'in_stock', 34),
+
